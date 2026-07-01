@@ -1,4 +1,4 @@
-# Puffkin SIOVS - Serial Number & Inventory Verification System
+# EPuff SIOVS - Serial Number & Inventory Verification System
 
 A comprehensive full-stack application for managing product serialization, inventory tracking, and anti-counterfeiting verification for Puffkin branded products.
 
